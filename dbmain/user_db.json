@@ -1,0 +1,20 @@
+[
+  {
+    "number": "12064869113",
+    "number_jid": "12064869113@s.whatsapp.net",
+    "is_admin": true,
+    "poin": 10
+  },
+  {
+    "number": "6281717173021",
+    "number_jid": "6281717173021@s.whatsapp.net",
+    "is_admin": false,
+    "poin": 10
+  },
+  {
+    "number": "6281806287731",
+    "number_jid": "6281806287731@s.whatsapp.net",
+    "is_admin": false,
+    "poin": 10
+  }
+]
